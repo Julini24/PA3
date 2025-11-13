@@ -1,0 +1,179 @@
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUENTE Y FONDO */
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #fff4e6, #f4e1c3, #f9c9c9);
+    color: black;
+}
+
+/* CABECERA */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: white;
+    text-align: center;
+    z-index: 1000;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+header h1 {
+    font-family: "Georgia", serif;
+    font-size: 3em;
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-size: 0.95em;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.activo {
+    color: #F36A6A;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor {
+    margin-top: 170px;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* BLOG */
+.contenido-blog {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.imagen-principal img {
+    width: 80%;
+    border-radius: 2px;
+    object-fit: cover;
+}
+
+.contenido-blog h3 {
+    margin-top: 20px;
+    color: #8c4c13;
+    font-size: 1.6em;
+}
+
+.texto-blog {
+    width: 85%;
+    max-width: 900px;
+}
+
+.texto-blog p {
+    text-align: justify;
+    line-height: 1.7;
+    font-size: 1em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Imagen redondeada y texto al lado */
+.contenido-secundario {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px auto;
+    width: 85%;
+}
+
+.contenido-secundario img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.contenido-secundario p {
+    text-align: justify;
+    line-height: 1.6;
+    width: 55%;
+}
+
+.final {
+    width: 80%;
+    margin: 2px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer .redes {
+    margin-top: 10px;
+}
+
+footer .redes a {
+    display: inline-block;
+    background-color: white;
+    color: black;
+    border-radius: 50%;
+    padding: 8px;
+    margin: 8px;
+    font-size: 1.1em;
+    transition: transform 0.3s, color 0.3s, background-color 0.3s;
+}
+
+footer .redes a:hover {
+    background-color: #F36A6A;
+    color: white;
+    transform: scale(1.1);
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    overflow-y: scroll;
+    /* Permite ver todo el contenido */
+    scrollbar-width: none;
+    /* Oculta la barra en Firefox */
+}
+
+body::-webkit-scrollbar {
+    display: none;
+    /* Oculta la barra en Chrome, Edge, Safari */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+footer .redes a {
+  position: relative;
+  z-index: 10;
+}

@@ -1,0 +1,170 @@
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #fff4e6, #f4e1c3, #f9c9c9);
+    color: black;
+}
+
+/* CABECERA */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: white;
+    text-align: center;
+    z-index: 1000;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+header h1 {
+    font-family: "Georgia", serif;
+    font-size: 3em;
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-size: 0.95em;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.activo {
+    color: #F36A6A;
+}
+
+/* CONTENIDO */
+.contenedor {
+    margin-top: 170px;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.titulo {
+    background-color: #222;
+    color: rgb(194, 194, 194);
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+/* GRID PRINCIPAL */
+.contenido {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+}
+
+.texto h3 {
+    margin-bottom: 10px;
+}
+
+.texto p {
+    text-align: justify;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* IMÁGENES EQUIPO */
+.imagenes {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.imagenes img {
+    width: 48%;
+    border-radius: 2px;
+}
+
+/* PUBLICIDAD */
+.publicidad h3 {
+    color: black;
+    text-align: center;
+    padding: 2px;
+    margin-bottom: 2px;
+}
+
+.publicidad img {
+    width: 90%;
+    border-radius: 2px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer .redes {
+    margin-top: 10px;
+
+}
+
+footer .redes a {
+    display: inline-block;
+    background-color: white;
+    color: black;
+    border-radius: 50%;
+    padding: 8px;
+    margin: 8px;
+    font-size: 1.1em;
+    transition: transform 0.3s, color 0.3s, background-color 0.3s;
+
+}
+
+footer .redes a:hover {
+    background-color: #F36A6A;
+    ;
+    color: white;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    overflow-y: scroll;
+    /* Permite ver todo el contenido */
+    scrollbar-width: none;
+    /* Oculta la barra en Firefox */
+}
+
+body::-webkit-scrollbar {
+    display: none;
+    /* Oculta la barra en Chrome, Edge, Safari */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+footer .redes a {
+  position: relative;
+  z-index: 10;
+}

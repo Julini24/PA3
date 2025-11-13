@@ -1,0 +1,230 @@
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #fff4e6, #f4e1c3, #f9c9c9);
+    color: black;
+}
+
+/* CABECERA */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: white;
+    text-align: center;
+    z-index: 1000;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+header h1 {
+    font-family: "Georgia", serif;
+    font-size: 3em;
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-size: 0.95em;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.activo {
+    color: #f0687f;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    margin-top: 180px;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* TÍTULO */
+.titulo {
+    background-color: #222;
+    color: rgb(230, 230, 230);
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* SECCIÓN CONTACTO */
+.contacto .contenido {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    background-color: #f4e1c3;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* INFORMACIÓN DE CONTACTO */
+.info-contacto {
+    background-color: #f4e1c3;
+}
+
+.info-contacto h3 {
+    background-color: black;
+    color: white;
+    padding: 8px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.info-contacto table {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.info-contacto th {
+    text-align: left;
+    width: 35%;
+    padding: 5px;
+}
+
+.info-contacto td {
+    padding: 5px;
+}
+
+.info-contacto p {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.foto img {
+    display: block;
+    margin: 0 auto;
+    width: 30%;
+    border-radius: 5px;
+}
+
+/* FORMULARIO */
+.formulario form {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.formulario label {
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.formulario input,
+.formulario textarea {
+    margin-top: 5px;
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-size: 0.9em;
+    font-family: inherit;
+}
+
+.formulario textarea {
+    resize: none;
+    height: 100px;
+}
+
+.formulario button {
+    background-color: #f0687f;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.formulario button:hover {
+    background-color: #d8546b;
+}
+
+/* MAPA */
+.mapa {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.mapa h3 {
+    background-color: black;
+    color: white;
+    padding: 8px;
+    margin-bottom: 8px;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer .redes {
+    margin-top: 10px;
+}
+
+footer .redes a {
+    display: inline-block;
+    background-color: white;
+    color: black;
+    border-radius: 50%;
+    padding: 8px;
+    margin: 8px;
+    transition: transform 0.3s, color 0.3s;
+}
+
+footer .redes a:hover {
+    background-color: #f0687f;
+    color: white;
+}
+
+/* OCULTAR SCROLL */
+html, body {
+    height: 100%;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+footer .redes a {
+  position: relative;
+  z-index: 10;
+}
